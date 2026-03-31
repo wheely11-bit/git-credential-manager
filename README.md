@@ -1,4 +1,4 @@
-# Git Credential Manager
+# Git Credential Manager wheely11-bit
 
 [![Build Status][build-status-badge]][workflow-status]
 
