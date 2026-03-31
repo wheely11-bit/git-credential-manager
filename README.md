@@ -19,7 +19,7 @@ provide single-factor authentication support for username/password only.
 GCM replaces both the .NET Framework-based
 [Git Credential Manager for Windows][gcm-for-windows] and the Java-based
 [Git Credential Manager for Mac and Linux][gcm-for-mac-and-linux].
-
+MIT Licensed
 ## Install
 
 See the [installation instructions][install] for the current version of GCM for
